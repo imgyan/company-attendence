@@ -1,0 +1,12 @@
+target/
+.git/
+.gitignore
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+private-uploads/
+**/private-uploads/
+*.log
